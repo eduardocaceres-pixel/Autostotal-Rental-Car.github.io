@@ -1,0 +1,554 @@
+/* =========================================
+   1. RESET Y CONFIGURACIÓN GENERAL
+   ========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background-color: #f5f5f5;
+    padding-top: 80px; /* Espacio para la navbar fija */
+    color: #333;
+}
+
+/* =========================================
+   2. NAVBAR
+   ========================================= */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #f2f2f2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.nav-logo img {
+    width: 140px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: rgb(9, 7, 7);
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ff4d4d;
+}
+
+/* =========================================
+   3. HERO (PORTADA)
+   ========================================= */
+.hero {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("img/fondo.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 700px;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+/* BOTONES */
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 14px 30px;
+    border-radius: 30px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-blue {
+    background-color: #1e90ff;
+    color: white;
+}
+
+.btn-blue:hover {
+    background-color: #187bcd;
+}
+
+.btn-whatsapp {
+    background-color: #25d366;
+    color: white;
+}
+
+.btn-whatsapp:hover {
+    background-color: #1ebe5d;
+}
+
+/* =========================================
+   4. SECCIÓN INFO (QUIÉNES SOMOS)
+   ========================================= */
+.info-section {
+    background-image: url("img/fila-3-columna-1.jpg");
+    padding: 80px 20px;
+    background-size: cover;
+    background-position: center;
+}
+
+.container-flex {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.glass-info-card {
+    background: #8ba9d8;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 25px; 
+    padding: 50px 30px;
+    text-align: center;
+    flex: 1;
+    min-width: 300px;
+}
+
+.glass-info-card h3 {
+    color: white;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.glass-info-card p {
+    color: white;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.btn-info {
+    background-color: #3170d7;
+    color: white;
+    padding: 12px 35px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block;
+    box-shadow: 0 4px 15px rgba(255, 255, 255, 0.2);
+}
+
+/* =========================================
+   5. SECCIÓN VEHÍCULOS (CATÁLOGO)
+   ========================================= */
+.vehicles {
+    padding: 80px 20px;
+    background-color: white;
+    text-align: center;
+}
+
+.vehicle-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.vehicle-card {
+    background-image:url(img/auto1.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color: rgb(188, 189, 192);
+    width: 280px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(255, 255, 255, 0.146);
+    transition: 0.3s;
+}
+
+.vehicle-card:hover {
+    transform: translateY(-8px);
+}
+
+.vehicle-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* =========================================
+   6. SECCIÓN REQUISITOS
+   ========================================= */
+.requirements-highlight {
+    background-color: #8ba9d8;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.requirements-highlight h2 {
+    color: white;
+    font-size: 36px;
+    margin-bottom: 50px;
+}
+
+.requirements-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.req-card {
+    background: rgba(255, 255, 255, 0.15); /* Efecto cristal */
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    padding: 40px 20px;
+    flex: 1;
+    min-width: 220px;
+    transition: 0.3s;
+}
+
+.req-card:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-5px);
+}
+
+.icon-req {
+    color: white;
+    font-size: 45px;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.req-card p {
+    color: white;
+    font-weight: 500;
+    font-size: 16px;
+}
+
+/* =========================================
+   7. CONTACTO Y WHATSAPP FLOTANTE
+   ========================================= */
+.contact {
+    padding: 80px 20px;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #25d366;
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    z-index: 1000;
+    transition: 0.3s;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+}
+
+/* =========================================
+   8. FOOTER Y RESPONSIVE
+   ========================================= */
+.footer {
+    background-color: #062f4f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 768px) {
+    .navbar { 
+        padding: 15px; 
+        flex-direction: column; 
+    }
+    .nav-links { 
+        gap: 15px; 
+        margin-top: 10px; 
+    }
+    .hero h1 { font-size: 32px; }
+    .requirements-highlight h2 { font-size: 28px; }
+    .glass-info-card { flex: none; width: 100%; }
+}
+/* =========================================
+   FONDO PÁGINA VEHÍCULOS
+   ========================================= */
+
+.vehicles {
+    background-image: url("img/fondo-vehiculos.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    padding: 80px 20px;
+}
+.vehicle-link {
+  text-decoration: none;
+  color: inherit;
+}
+/* =========================================
+   LOGO EN PÁGINA VEHÍCULOS
+   ========================================= */
+
+.vehiculos-header {
+    display: flex;
+    justify-content: center;
+    margin-top: 120px;
+    margin-bottom: 40px;
+}
+
+.vehiculos-logo {
+    width: 220px;
+    opacity: 0.95;
+}
+
+/* VEHÍCULO DETALLE */
+.vehicle-detail {
+  display: flex;
+  gap: 50px;
+  padding: 120px 80px;
+  background: rgb(248, 246, 246);
+}
+
+.vehicle-left {
+  flex: 1;
+}
+
+.vehicle-left h1 {
+  font-size: 42px;
+  color: #f2f9ff;
+  margin-bottom: 20px;
+}
+
+.vehicle-tags span {
+  background: #6690ba;
+  padding: 8px 15px;
+  border-radius: 20px;
+  margin-right: 10px;
+  font-weight: 600;
+}
+
+.vehicle-image {
+  width: 100%;
+  max-width: 500px;
+  margin-top: 40px;
+}
+
+.vehicle-right {
+  flex: 1;
+}
+
+.price {
+  font-size: 48px;
+  font-weight: 700;
+  color: #0a3d62;
+  margin-bottom: 20px;
+}
+
+.rent-btn {
+  background: red;
+  color: white;
+  padding: 15px 40px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+  margin-bottom: 40px;
+}
+
+.specs, .extras {
+  margin-bottom: 30px;
+}
+
+.specs h3, .extras h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 5px;
+}
+
+.specs p, .extras p {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+.vehicle-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+/* =========================================
+   DETALLE DE VEHÍCULO
+   ========================================= */
+
+.vehicle-detail {
+    max-width: 1200px;
+    background-image: url("img/fondo-vehiculos.jpg");
+    background-repeat: no-repeat;
+    margin: 140px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    padding: 20px;
+}
+
+.vehicle-left h1 {
+    font-size: 42px;
+    color: #0a3d62;
+    margin-bottom: 15px;
+}
+
+.vehicle-tags span {
+    background: #eaf2fb;
+    padding: 8px 15px;
+    border-radius: 20px;
+    margin-right: 10px;
+    font-weight: 500;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.vehicle-image {
+    width: 100%;
+    max-width: 500px;
+}
+
+.vehicle-right {
+    position: relative;
+}
+
+.vehicle-price {
+    font-size: 48px;
+    font-weight: 700;
+    color: #0a3d62;
+    margin-bottom: 20px;
+}
+
+.btn-rent {
+    background: #e60023;
+    color: rgb(255, 255, 255);
+    padding: 15px 40px;
+    border-radius: 30px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    margin-bottom: 40px;
+}
+
+.specs h3,
+.extras h3 {
+    margin-bottom: 15px;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 10px;
+}
+
+.specs ul,
+.extras ul {
+    list-style: none;
+    padding: 0;
+}
+
+.specs li,
+.extras li {
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 30px;
+    color: #1e90ff;
+    text-decoration: none;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .vehicle-detail {
+        grid-template-columns: 1fr;
+        margin-top: 120px;
+    }
+}
+/* La Navbar es el contenedor principal */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #f2f2f2;
+    display: flex; /* Esto pone los elementos en línea */
+    justify-content: space-between; /* Empuja el logo a la izquierda y links a la derecha */
+    align-items: center; /* Centra el logo verticalmente respecto a los links */
+    padding: 10px 40px; /* Margen interno para que no pegue al borde de la pantalla */
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Control del tamaño del logo */
+.nav-logo img {
+    height: 60px; /* Ajusta esta altura según tu logo */
+    width: auto;  /* Mantiene la proporción original */
+    display: block;
+}
+
+/* Opcional: Si quieres que el logo sea un link al inicio */
+.nav-logo {
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.nav-logo:hover {
+    transform: scale(1.05); /* Efecto de crecimiento al pasar el mouse */
+}
+
+
+
+
